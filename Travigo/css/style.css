@@ -426,7 +426,7 @@ button, select {
 }
 
 #container {
-  border: solid 3px var(--main-color);
+  border: solid 3px var(--text-color);
   margin: 0 auto;
   max-width: 650px;
   max-height: 650px;
@@ -439,7 +439,7 @@ form {
 }
 
 .contact h2 {
-  color: var(--main-color);
+  color: var(--text-color);
   font-size: 32px;
   font-weight: 700;
   letter-spacing: 7px;
@@ -451,7 +451,7 @@ form {
 input[type='text'], [type='email'], select, textarea {
 	background: none;
   border: none;
-	border-bottom: solid 2px var(--main-color);
+	border-bottom: solid 2px var(--text-color);
 	color: var(--text-color);
 	font-size: 1.000em;
   font-weight: 400;
@@ -490,13 +490,13 @@ input[type='text']:focus, [type='email']:focus, textarea:focus {
 }
 
 ::-webkit-input-placeholder {
-	color: var(--main-color);
+	color: var(--text-color);
 }
 
 #form_button {
   background: none;
-  border: solid 2px var(--main-color);
-  color: var(--main-color);
+  border: solid 2px var(--text-color);
+  color: var(--text-color);
   cursor: pointer;
   display: inline-block;
   font-family: Helvetica, Arial, sans-serif;
@@ -592,6 +592,7 @@ input[type='text']:focus, [type='email']:focus, textarea:focus {
 		padding: 17px 3%;
 		transition: .2s;
 	}
+	
 	header.sticky{
 		padding: 10px 3%;
 		transition: .2s;
@@ -628,9 +629,10 @@ input[type='text']:focus, [type='email']:focus, textarea:focus {
 	}
 	
 	.home{
-		height: 88vh;
+		height: 100vh;
 		text-align: center;
 	}
+	
 	.navbar{
 		position: absolute;
 		top: 0;
@@ -665,6 +667,8 @@ input[type='text']:focus, [type='email']:focus, textarea:focus {
 }
 
 @media (max-width: 575px){
+
+	
 
 	.container{
 		padding: 20px;
