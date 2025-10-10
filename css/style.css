@@ -35,11 +35,16 @@ header{
 	transition: ease .40s;
 }
 .logo{
+	
+
+	width: 200px;
+}
+/* .logo{
 	font-size: 35px;
 	font-weight: 600;
 	letter-spacing: 1px;
 	color: var(--bg-color);
-}
+} */
 .navbar{
 	display: flex;
 }
@@ -169,7 +174,7 @@ header.sticky{
 	box-shadow: rgba(33,35,38, 0.1) 0px 10px 10px -10px;
 }
 .sticky .logo{
-	color: var(--text-color);
+	content: url(../img/dark_logo.png);
 }
 .sticky .navbar a{
 	color: var(--text-color);
@@ -392,16 +397,18 @@ header.sticky{
 	cursor: pointer;
 }
 
-#contact{
-	background: var(--main-color);
-}
-
-
-
 .contact {
-	margin: 150px;
+	margin: 100px;
   	padding: 10px;
 }
+
+#contact{
+	background: var(--main-color);
+	
+}
+
+
+
 
 button {
   overflow: visible;
@@ -431,7 +438,7 @@ button, select {
   max-width: 650px;
   max-height: 650px;
   position: relative;
-  width: 100%;
+  width: 40vw;
 }
 
 form {
@@ -668,7 +675,16 @@ input[type='text']:focus, [type='email']:focus, textarea:focus {
 
 @media (max-width: 575px){
 
-	
+
+
+	/* #container {
+  border: solid 3px var(--text-color);
+  margin: 0 auto;
+  max-width: 650px;
+  max-height: 650px;
+  position: relative;
+  width: 60vh;
+} */
 
 	.container{
 		padding: 20px;
